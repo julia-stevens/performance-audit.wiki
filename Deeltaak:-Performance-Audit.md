@@ -128,6 +128,9 @@ _Measures the largest burst of layout shift scores for every unexpected layout s
 
 ![waterfall](https://github.com/user-attachments/assets/68b36e79-9932-4f87-92cc-8941e531e8e7)
 
+### Bevindingen 
+De website laadt traag door blokkerende JavaScript-bestanden, grote en trage SVG's, en externe bronnen zoals YouTube en Google Fonts. Daarnaast veroorzaken meerdere 404's vertraging, en is het totale aantal HTTP-verzoeken hoog, wat de performance negatief beïnvloedt.
+
 ### Verklaringen performance problemen 
 **Trage requests & blokkerende scripts**
 - CSS laden redelijk snel, maar JS blokkeren verder laden en renderen 
@@ -139,7 +142,13 @@ _Measures the largest burst of layout shift scores for every unexpected layout s
 - Een aantal requests duren erg lang (regel 75, 76, 108). Om dit te verbeteren kunnen svg's bijvoorbeeld pas ingeladen worden wanneer ze nodig zijn. 
 
 **Externe scripts en fonts**
+- YouTube, FontAwesome en Google API's vertragen het laden 
 
+**Grote DOM**
+- Er zijn meer dan 190 HTTP requests en dit is vrij veel. 
+
+**Lange JS Execution**
+- Veel lange oranje blokken onderaan, duidt op een hoge CPU-belasting. 
 
 ## Bronnen
 - [PageSpeed Insights – Over de tool en hoe scores worden berekend](https://developers.google.com/speed/docs/insights/v5/about)
