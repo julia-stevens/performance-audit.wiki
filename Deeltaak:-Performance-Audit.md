@@ -6,7 +6,7 @@
 * [Bronnen](#bronnen)
 
 ## Inleiding
-Voor deze leertaak test ik de website van mijn middelbare school, namelijk: [Het Streek Lyceum](https://www.hetstreek.nl/lyceum/)
+Voor deze deeltaak test ik de website van mijn middelbare school, namelijk: [Het Streek Lyceum](https://www.hetstreek.nl/lyceum/)
 
 <img width="800" alt="image" src="https://github.com/user-attachments/assets/4aad3873-bdfa-4948-994c-9720989763fe" />
 
